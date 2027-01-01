@@ -5,7 +5,7 @@ permalink: /Resume/
 ---
 
 **Rithika Sankar**  
-PhD Candidate in Integrative Systems Biology, School of Medicine  
+PhD in Integrative Systems Biology, School of Medicine  
 Department of Biological Sciences, University of Pittsburgh  
 A527 Langley Hall, 4249 Fifth Avenue, Pittsburgh, PA, USA  
 Phone: +1 412-616-6096  
@@ -17,8 +17,8 @@ Website: [https://rithika-sankar.github.io/](https://rithika-sankar.github.io/)
 
 ## EDUCATION
 
-- **In Progress**  
-  Ph.D., Integrative Systems Biology (Exp 2026)
+- **December 2026**  
+  Ph.D., Integrative Systems Biology 
   School of Medicine, University of Pittsburgh, USA
 
 - **2015 – 2019**  
